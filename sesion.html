@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inicio de Sesion</title>
+    <link rel="stylesheet" href="estilos/estilo.css" />
+    <script src="script/script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <h1>Tienda de Percusiones y Baterias</h1>
+        <p>Especialistas en baterías y accesorios para percusionistas</p>
+        <section id="iconos" style="background-color: #0f0249; gap: 50px; text-align: right;">
+            <a href="index.html"><button class="boton-pag"><i class="fa-solid fa-house"></i></button></a>
+            <a href="carrito.html"><button class="boton-pag"><i class="fa-solid fa-cart-shopping"></i></button></a>
+            <a href="sesion.html"><button class="boton-pag"><i class="fa-solid fa-user"></i></button></a>
+        </section>
+    </header>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+    </nav>
+  
+    <div class="login-caja">
+        <h2>Iniciar Sesión</h2>
+        <form id="login">
+            <label for="correo">Correo Electronico</label><br/>
+            <input type="text" id="correo" name="correo" required><br/><br/>
+
+            <label for="contrasena">Contraseña:</label><br/>
+            <input type="password" id="contrasena" name="contrasena" required><br/><br/>
+
+            <a href="index.html"><button class="Boton" type="submit">Ingresar</button></a>
+        </form>
+    </div>
+    <p style="text-align: center;">No te registraste? <a href="registro.html">Registrate</a></p>
+
+</body>
+</html>

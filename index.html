@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Percusiones - Baterías y Accesorios</title>
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <script src="script/script.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+            <h1>Tienda de Percusiones y Baterias</h1>
+            <p>Especialistas en baterías y accesorios para percusionistas</p>
+        <section id="iconos" style="background-color: #0f0249; gap: 50px; text-align: right;">
+            <a href="index.html"><button class="boton-pag"><i class="fa-solid fa-house"></i></button></a>
+            <a href="carrito.html"><button class="boton-pag"><i class="fa-solid fa-cart-shopping"></i></button></a>
+            <a href="sesion.html"><button class="boton-pag"><i class="fa-solid fa-user"></i></button></a>
+        </section>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+    </nav>
+
+    <section id="inicio">
+        <h2>Bienvenido a nuestra tienda</h2>
+        <p>En Tienda de F.V Percusiones, ofrecemos una amplia gama de baterías, tambores y accesorios de alta calidad. Ya seas un principiante o un profesional, tenemos lo que necesitas para hacer sonar tus ritmos.</p>
+        <p>Explora nuestros productos destacados:</p>
+    </section>
+
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imagenes/imagen1 carrusel.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Escobillas medida estandar X55a</h5>
+                
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/imagen2 carrusel.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Pedal estandar de BOMBO </h5>
+                  
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/imagen3 carrusel.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Platillo estandar con palillos 5B DE REGALO</h5>
+                 
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <section id="productos">
+        <h2>Productos Destacados</h2>
+        <div class="producto">
+            <img src="imagenes/bateria.jpg" alt="Batería Acústica">
+            <h3 class="card-title">Batería Acústica Profesional "DW drums"</h3>
+            <p class="card-text">Kit completo de 5 piezas con parches de alta calidad. Precio: $1000</p>
+            <button class="btn-agregar" data-id="1" data-nombre="Batería Acústica Profesional DW drums" data-precio="1000" 
+            data-imagen="imagenes/bateria.jpg">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="imagenes/palillos.jpg" alt="Baquetas">
+            <h3 class="card-title">Palillos</h3>
+            <p class="card-text">palillos con punta de nylon y madera. Precio: $20</p>
+            <button class="btn-agregar" data-id="2" data-nombre="Palillos" data-precio="20" 
+            data-imagen="imagenes/palillos.jpg">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="imagenes/accesorios.jpg" alt="Accesorios">
+            <h3 class="card-title">Accesorios para Batería</h3>
+            <p class="card-text">Incluye pedales, soportes y afinadores. Precio: $500</p>
+            <button class="btn-agregar" data-id="3" data-nombre="Accesorios para Batería" data-precio="20" 
+            data-imagen="imagenes/palillos.jpg">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="imagenes/conga.jpg" alt="Tambor Conga">
+            <h3 class="card-title">Tambor Conga</h3>
+            <p class="card-text">Tambor tradicional cubano, ideal para ritmos latinos. Precio: $200</p>
+            <button class="btn-agregar" data-id="4" data-nombre="Tambor Conga" data-precio="200" 
+            data-imagen="imagenes/conga.jpg">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="imagenes/platillos.jpg" alt="Platillos">
+            <h3 class="card-title">Cymbals</h3>
+            <p class="card-text">Variedad de platillos para crash, ride y hi-hat. Precio: $100</p>
+            <button class="btn-agregar" data-id="5" data-nombre="Cymbals" data-precio="100" 
+            data-imagen="imagenes/platillos.jpg">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="imagenes/bateria electronica.jpg" alt="Batería Electrónica">
+            <h3 class="card-title">Batería Electrónica Portátil</h3>
+            <p class="card-text">Perfecta para prácticas silenciosas con sonidos digitales. Precio: $300</p>
+            <button class="btn-agregar" data-id="6" data-nombre="Batería Electrónica Portátil" data-precio="300" 
+            data-imagen="imagenes/bateria electronica.jpg">Agregar al carrito</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 F.V Tienda de Percusiones. Todos los derechos reservados.</p>
+        <h2>Contacto</h2>
+        <p>¿Tienes preguntas? Contáctanos:</p>
+        <p>Email: info@fv.percusionesm</p>
+        <p>Teléfono: +54 297 424 3261</p>
+        <p>Dirección: Calle de la Música, 123, caleta olivia, santa cruz, argentina</p>
+    </footer>
+
+</body>
+</html>
